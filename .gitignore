@@ -1,0 +1,15 @@
+# credential files — never commit
+credentials*.json
+token*.json
+*.pem
+*.key
+.env
+.env.*
+# raw event streams and materialized output (your data, not the repo's)
+events*.jsonl
+events*.json
+view.json
+index.html
+config/groups.json
+__pycache__/
+*.pyc

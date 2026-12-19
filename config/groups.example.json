@@ -1,0 +1,1 @@
+{"coverage_threshold":25,"exclude_prefixes":["test"],"groups":{"api":["api"],"batch":["batch"],"deterministic":["deterministic"],"interactive":["interactive","job"],"local":["local"]},"small_cell":5,"statements":{"batch":"batch work is metered on the provider surface; this stream sees none of it"},"window_hours":168}
