@@ -2,6 +2,8 @@
 
 🎯 **TL;DR** — Publish an operations ticker from a private event stream without publishing the stream. A small, dependency-free bridge materializes aggregate counters only — allowlist selection, small-cell suppression, hour/day bucketing — and a renderer turns that view into one static page. Payloads, names, and paths are never selected, so they cannot leak.
 
+> Extracted from a running personal agent-infrastructure system; scrubbed, fresh history where noted. Published Dec 2026.
+
 **🧭 What it does · 2 steps**
 - **Materialize** (`src/sanitized_ticker.py`) — reads JSONL events, deduplicates, drops excluded sources, and writes `view.json`: scale, group coverage, sources, kinds, states, daily/hourly buckets, 24h window, usage totals.
 - **Render** (`src/render.py`) — turns `view.json` into a single static `index.html` with metric cards, a group-coverage table, hourly rates, and a live staleness badge (over 2h reads STALE). The renderer never sees raw events.
